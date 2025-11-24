@@ -1,0 +1,20 @@
+// moverr/.vscode/settings.json
+{
+    "[python]": {
+      "editor.defaultFormatter": "charliermarsh.ruff",
+      "editor.formatOnSave": true,
+      "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit"
+      }
+    },
+  
+    "python.defaultInterpreterPath": ".venv/bin/python",
+    
+    "ruff.interpreter": [".venv/bin/python"],
+    "ruff.importStrategy": "fromEnvironment",
+  
+    "mypy-type-checker.interpreter": [".venv/bin/python"],
+    "mypy-type-checker.importStrategy": "fromEnvironment",
+    "mypy-type-checker.reportingScope": "workspace"
+  }
