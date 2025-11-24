@@ -13,8 +13,8 @@ default:
 dev:
     uv run python manage.py runserver
 
-startapp {app_name}:
-    uv run python manage.py startapp {app_name}
+startapp app_name:
+    uv run python manage.py startapp {{app_name}}
 
 createsuperuser:
     uv run python manage.py createsuperuser
@@ -22,8 +22,8 @@ createsuperuser:
 makemigrations:
     uv run python manage.py makemigrations
 
-sqlmigrate {app_name} {migration_name}:
-    uv run python manage.py sqlmigrate {app_name} {migration_name}
+sqlmigrate app_name migration_name:
+    uv run python manage.py sqlmigrate {{app_name}} {{migration_name}}
 
 migrate:
     uv run python manage.py migrate
