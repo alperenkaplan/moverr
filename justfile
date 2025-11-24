@@ -52,7 +52,7 @@ type:
 test:
     uv run pytest
 
-check: lint type
+check: lint type test
 
 # ------------------------------------------------------------------------------
 # MAINTENANCE
